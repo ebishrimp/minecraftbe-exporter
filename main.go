@@ -1,1 +1,5 @@
-/*no plan now*/
+package main
+
+func main() {
+	/*no plan now*/
+}
